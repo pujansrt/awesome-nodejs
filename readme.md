@@ -445,6 +445,7 @@
 - [multistream](https://github.com/feross/multistream) - Combine multiple streams into a single stream.
 - [readable-stream](https://github.com/nodejs/readable-stream) - Mirror of Streams2 and Streams3 implementations in core.
 - [through2-concurrent](https://github.com/almost/through2-concurrent) - Transform object streams concurrently.
+- [data-genie](https://github.com/pujansrt/data-genie) - Stream-first high-performant ETL engine
 
 ### Real-time
 
