@@ -440,6 +440,7 @@
 - [peek-stream](https://github.com/mafintosh/peek-stream) - Transform stream that lets you peek the first line before deciding how to parse it.
 - [binary-split](https://github.com/maxogden/binary-split) - Newline (or any delimiter) splitter stream.
 - [byline](https://github.com/jahewson/node-byline) - Super-simple line-by-line Stream reader.
+- [data-genie](https://github.com/pujansrt/data-genie) - High-performance, streaming-first ETL engine for processing massive datasets with a constant memory footprint.
 - [first-chunk-stream](https://github.com/sindresorhus/first-chunk-stream) - Transform the first chunk in a stream.
 - [pad-stream](https://github.com/sindresorhus/pad-stream) - Pad each line in a stream.
 - [multistream](https://github.com/feross/multistream) - Combine multiple streams into a single stream.
